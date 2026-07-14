@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manuel Seoane Corrales</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style(1).css">
+</head>
+
+<body>
+    <div class="layout">
+        <aside class="contenedor" id="content">
+            <h2>EGRESADOS</h2>
+
+            <nav aria-label="Menú principal">
+                <p class="titulo">MENÚ</p>
+                <a href="dashboard/index.html" class="active">
+                    <i class="fa-solid fa-gauge" aria-hidden="true"></i>
+                    Dashboard
+                </a>
+
+                <p class="titulo">GESTIÓN DE EGRESADOS</p>
+                <a href="alumnos/index.php">
+                    <i class="fa-solid fa-users" aria-hidden="true"></i>
+                    Alumnos
+                </a>
+                <a href="#">
+                    <i class="fa-solid fa-square-check" aria-hidden="true"></i>
+                    Egresados
+                </a>
+                <a href="#">
+                    <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+                    Grados académicos
+                </a>
+
+                <p class="titulo">MANTENEDORES</p>
+                <a href="#">
+                    <i class="fa-regular fa-folder" aria-hidden="true"></i>
+                    Programa de estudios
+                </a>
+                <a href="#">
+                    <i class="fa-regular fa-clock" aria-hidden="true"></i>
+                    Turnos
+                </a>
+                <a href="#">
+                    <i class="fa-regular fa-folder-open" aria-hidden="true"></i>
+                    Periodos académicos
+                </a>
+                <a href="#">
+                    <i class="fa-regular fa-file" aria-hidden="true"></i>
+                    Familias productivas
+                </a>
+                <a href="#">
+                    <i class="fa-regular fa-user" aria-hidden="true"></i>
+                    Usuarios
+                </a>
+            </nav>
+        </aside>
+
+        <div class="principal">
+            <header class="navbar">
+                <div class="lado-izquierdo">
+                    <button class="icono-navbar" id="btn-menu" type="button" aria-label="Abrir o cerrar menú lateral">
+                        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+                    </button>
+                </div>
+
+                <div class="lado-derecho">
+                    <button class="icono-navbar" id="btn-fullscreen" type="button"
+                        aria-label="Activar pantalla completa">
+                        <i class="fa-solid fa-expand" aria-hidden="true"></i>
+                    </button>
+
+                    <button class="icono-navbar" id="btn-darkmode" type="button" aria-label="Activar modo oscuro">
+                        <i class="fa-regular fa-moon" aria-hidden="true"></i>
+                    </button>
+
+                    <button class="icono-navbar" type="button" aria-label="Notificaciones">
+                        <i class="fa-regular fa-bell" aria-hidden="true"></i>
+                    </button>
+
+                    <button class="usuario" id="usuario" type="button" aria-expanded="false"
+                        aria-controls="menu-usuario">
+                        <span class="avatar-usuario" aria-hidden="true">
+                            <i class="fa-solid fa-user"></i>
+                        </span>
+
+                        <span class="datos-usuario">
+                            <span class="nombre">Jhon A Villa Flores</span>
+                            <span class="cargo">Administrador</span>
+                        </span>
+
+                        <i class="fa-solid fa-chevron-down flecha-usuario" aria-hidden="true"></i>
+                    </button>
+
+                    <div class="menu-usuario" id="menu-usuario">
+                        <a href="#">
+                            <i class="fa-regular fa-user" aria-hidden="true"></i>
+                            Mi perfil
+                        </a>
+                        <a href="#">
+                            <i class="fa-solid fa-gear" aria-hidden="true"></i>
+                            Configuración
+                        </a>
+                        <a href="#">
+                            <i class="fa-solid fa-right-from-bracket" aria-hidden="true"></i>
+                            Cerrar sesión
+                        </a>
+                    </div>
+                </div>
+            </header>
+
+            <main class="contenido1">
+                <div class="encabezado">
+                    <h1>DASHBOARD</h1>
+                    <div class="ruta" aria-label="Ruta de navegación">
+                        <a href="#">MENÚ</a>
+                        <span>&gt;</span>
+                        <span>DASHBOARD</span>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
